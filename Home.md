@@ -1,1 +1,3 @@
-Welcome to the ecommerce-ui-template wiki!
+E-commerce web app
+
+Using Angular, NGRX, Observable
