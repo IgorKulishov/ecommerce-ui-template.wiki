@@ -1,6 +1,5 @@
-# E-commerce 
 ## Framework 
-Angular
+Angular 8
 ## Libraries 
 NGRX, Observable
 ## Constants and default value
