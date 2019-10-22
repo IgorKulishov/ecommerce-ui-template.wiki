@@ -13,8 +13,8 @@ in file `/src/app/core/consts/consts.ts`
 
 E.g.
 
-A) default language 'en'
+A) default language `'en'`
 
-B) default role 'seller'
+B) default role `'seller'`
 
 ***
